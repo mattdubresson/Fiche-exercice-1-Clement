@@ -1,0 +1,87 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{margin=2cm}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\pagestyle{fancy}
+
+% Nettoyer les styles par défaut
+\fancyhf{}
+
+% En-têtes
+\fancyhead[L]{Fiches d'exercices pour Clément} % à gauche
+\fancyhead[R]{Matteo Dubresson} % à droite
+
+% Pieds de page
+\fancyfoot[C]{\thepage} % numéro de page centré
+
+%Titre et généralités
+\title{Fiche d'exercices \\ pour Clément Bée}
+\date{25/09/2025}
+\author{}
+
+%Espace entre les subsections
+\titlespacing*{\subsection}{0pt}{5ex plus 0.5ex minus 0.2ex}{1.5ex plus 0.2ex}
+
+
+
+
+\begin{document}
+
+\maketitle
+
+\subsection*{Exercice 1 : }
+Déterminer les limites suivantes si elles existent :
+
+\[
+1.\ \lim_{x \to +\infty} x \left( 5 - \frac{4}{(x-3)^2} \right)
+\qquad
+2.\lim_{x \to 0^-} \frac{4 \ln\left(x+\tfrac{1}{2}\right)}{x}
+\]
+
+
+\subsection*{Exercice 2 : }
+Calculer les limites suivantes si elles existent. On pourra étudier le signe du dénominateur.
+
+\[1.  \lim_{x \to 5^+} \frac{x^2 - 11x + 28}{x^2 - 25} \]
+\[2. \lim_{x \to 5^-} \frac{x^2 - 11x + 28}{x^2 - 25} \]
+\[3. \lim_{x \to 5^+} \frac{x^2 - 9x + 20}{x^2 - 25} \]
+\[4. \lim_{x \to 5^-} \frac{x^2 - 9x + 20}{x^2 - 25} \]
+
+
+
+\subsection*{Exercice 3 : }
+
+\[
+(u_n) \begin{cases} 
+u_0 = 1 \\ 
+u_{n+1} = \dfrac{9}{6 - u_n}
+\end{cases}
+\]
+
+Montrer par récurrence :  
+\[0 < u_n < 3 \quad \forall \, n \in \mathbb{N}\]
+\vspace{1cm}
+\subsection*{Exercice 4 : }
+Soit a et b deux réels. On considère la proposition suivante : si a + b est irrationnel, alors a ou b sont irrationnels.
+
+\begin{enumerate}
+    \item Quelle est la contraposée de cette proposition?
+    \item Démontrer la proposition.
+    \item Est-ce que la réciproque de cette proposition est toujours vraie?
+\end{enumerate}
+\vspace{0.8cm}
+\subsection*{Exercice 5 : }
+Montrer que 
+\[
+n! \geq 2^n \quad \forall \, n \geq 4
+\]
+
+\end{document}
